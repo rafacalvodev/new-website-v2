@@ -1,22 +1,39 @@
-## Development
+# Rafael Calvo - Desarrollador Web Freelance
+Página web personal/portafolio de desarrollador web freelance enfocado en trabajar con WordPress y como desarrollador front-end. Enfocado en trabajar con pymes y ongs.
 
-When starting the dev server, use background mode:
+## Stack
+- Lenguaje: HTML estricto, CSS estricto, TypeScript y JavaScript estrictos
+- Framework: Astro
+- Cumplimiento con nivel AA de accesibilidad basada en WCAG 2.2.
 
-```
-astro dev --background
-```
+## Comandos
+- `npm run dev` — Iniciar el servidor de desarrollo local en `localhost:4321`
+- `npm run build` — Construir el sitio de producción en `./dist/`
+- `npm run preview` — Previsualizar la compilación localmente antes de desplegar
+- `npm run astro ...` — Ejecutar comandos de la CLI como `astro add`, `astro check`
 
-Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
+## Estructura del proyecto
+- **src/** — Directorio principal de código fuente (componentes, páginas)
+- **public/** — Activos estáticos servidos en la URL raíz
+- Los componentes van en `src/components/`
+- Las páginas son archivos `.astro` en `src/pages/`
 
-## Documentation
+## Convenciones
+- [Estilo de nombres, p. ej. camelCase para variables y funciones.]
+- [Patrón a seguir, p. ej. validar toda entrada del usuario antes de
+usarla.]
 
-Full documentation: https://docs.astro.build
+## No hagas
+- [Límite duro, p. ej. no instalar dependencias sin avisar.]
+- [Regla de seguridad, p. ej. no subir archivos `.env*` al
+repositorio.]
+- [Antipatrón, p. ej. no usar `any` en TypeScript sin justificarlo.]
 
-Consult these guides before working on related tasks:
+## Flujo de trabajo
+- Antes de una tarea no trivial, propón un plan y espera mi OK.
+- Una tarea a la vez; al terminar, dime qué cambiaste para que lo
+revise.
+- Si no estás seguro al 80%, pregunta. No inventes.
 
-- [Adding pages, dynamic routes, or middleware](https://docs.astro.build/en/guides/routing/)
-- [Working with Astro components](https://docs.astro.build/en/basics/astro-components/)
-- [Using React, Vue, Svelte, or other framework components](https://docs.astro.build/en/guides/framework-components/)
-- [Adding or managing content](https://docs.astro.build/en/guides/content-collections/)
-- [Adding styles or using Tailwind](https://docs.astro.build/en/guides/styling/)
-- [Supporting multiple languages](https://docs.astro.build/en/guides/internationalization/)
+## Documentación
+- Referencias a más reglas, contexto, documentación y especificaciones.
