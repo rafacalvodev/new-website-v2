@@ -1,0 +1,24 @@
+---
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<section class="page-hero">
+  <div class="wrapper">
+    <div class="page-hero__grid">
+      <div class="page-hero__content">
+        <h1>{title}</h1>
+        <p>{description}</p>
+      </div>
+      <div class="page-hero__cta">
+        <a href="/contacto" class="button">
+          Quiero ponerme en contacto
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

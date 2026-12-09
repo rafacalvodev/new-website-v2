@@ -1,0 +1,302 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHero from "../components/PageHero.astro";
+
+import WebIcon from "../assets/icons/services/CarbonDevices.svg";
+import StoreIcon from "../assets/icons/services/CarbonShoppingCart.svg";
+import SearchIcon from "../assets/icons/services/CarbonQuery.svg";
+import ToolIcon from "../assets/icons/services/CarbonToolKit.svg";
+
+import ChatIcon from "../assets/icons/services/CarbonChat.svg";
+import SecurityIcon from "../assets/icons/services/CarbonIbmCloudKeyProtect.svg";
+import MaintenanceIcon from "../assets/icons/services/CarbonCloudServiceManagement.svg";
+import SocialIcon from "../assets/icons/services/CarbonNetwork2.svg";
+import MailIcon from "../assets/icons/services/CarbonMailAll.svg";
+---
+
+<BaseLayout>
+  <PageHero
+    title="Servicios"
+    description="Soluciones de desarrollo web, tiendas online, mantenimiento y optimización para pymes y organizaciones."
+  />
+
+  <section id="servicios" class="services">
+    <div class="container | flow">
+      <div class="services__header | flow">
+        <h2>Servicios web para PYMES y emprendimientos</h2>
+        <p>
+          Servicios web pensados para PYMES y emprendimientos en Venezuela e
+          internacionalmente: simples, efectivos y a tu medida. Desde crear tu
+          primera página hasta vender online o aparecer en Google, te ayudo a
+          crecer sin complicaciones.
+        </p>
+      </div>
+      <ul class="services__list">
+        <li class="services__item">
+          <details>
+            <summary>
+              <h3>Diseño y Desarrollo web</h3>
+              <span>&#8594;</span>
+            </summary>
+            <div class="services__panel">
+              <p>
+                Creación de sitios web profesionales, desde landing pages hasta
+                sitios corporativos robustos, adaptados a dispositivos móviles y
+                optimizados para la conversión.
+              </p>
+              <div class="card_buttons">
+                <a href="#" class="button whatsapp-button">
+                  Consultar por WhatsApp
+                </a>
+                <a href="#" class="button">
+                  Más sobre diseño web
+                </a>
+              </div>
+            </div>
+          </details>
+        </li>
+        <li class="services__item">
+          <details>
+            <summary>
+              <h3>Tiendas Online</h3>
+              <span>&#8594;</span>
+            </summary>
+            <div class="services__panel">
+              <p>
+                Desarrollo de tiendas virtuales seguras y fáciles de gestionar
+                con integración de sistemas de pago, gestión de inventario y
+                automatización de ventas.
+              </p>
+              <div class="card_buttons">
+                <a href="#" class="button whatsapp-button">
+                  Consultar por WhatsApp
+                </a>
+                <a href="#" class="button">
+                  Más sobre tiendas online
+                </a>
+              </div>
+            </div>
+          </details>
+        </li>
+        <li class="services__item">
+          <details>
+            <summary>
+              <h3>Optimización SEO y GEO</h3>
+              <span>&#8594;</span>
+            </summary>
+            <div class="services__panel">
+              <p>
+                Mejora de la visibilidad en Google mediante optimización técnica
+                (WPO), investigación de palabras clave y mejora de la velocidad
+                de carga para atraer tráfico orgánico.
+              </p>
+              <div class="card_buttons">
+                <a href="#" class="button whatsapp-button">
+                  Consultar por WhatsApp
+                </a>
+                <a href="#" class="button">
+                  Más sobre SEO
+                </a>
+              </div>
+            </div>
+          </details>
+        </li>
+        <li class="services__item">
+          <details>
+            <summary>
+              <h3>Mantenimiento Web</h3>
+              <span>&#8594;</span>
+            </summary>
+            <div class="services__panel">
+              <p>
+                Servicio de soporte técnico que incluye actualizaciones de
+                WordPress, monitoreo de seguridad contra hackeos, copias de
+                seguridad y resolución de errores.
+              </p>
+              <div class="card_buttons">
+                <a href="#" class="button whatsapp-button">
+                  Consultar por WhatsApp
+                </a>
+                <a href="#" class="button">
+                  Más sobre mantenimiento
+                </a>
+              </div>
+            </div>
+          </details>
+        </li>
+        <li class="services__item">
+          <details>
+            <summary>
+              <h3>Arreglo de webs hechas con IA</h3>
+              <span>&#8594;</span>
+            </summary>
+            <div class="services__panel">
+              <p>
+                Revisión y arreglo de sitios web generados con inteligencia
+                artificial, para asegurar que funcionen correctamente y cumplan
+                con los estándares de calidad.
+              </p>
+              <div class="card_buttons">
+                <a href="#" class="button whatsapp-button">
+                  Consultar por WhatsApp
+                </a>
+                <a href="#" class="button">
+                  Más sobre arreglo de webs
+                </a>
+              </div>
+            </div>
+          </details>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <section class="page-section | extra-services">
+    <div class="container">
+      <div class="flow">
+        <h2>Servicios adicionales.</h2>
+        <p>
+          Otros servicios que puedo ofrecer y puedes agregar a tu sitio web son:
+        </p>
+        <div class="grid">
+          <div class="left-col">
+            <ul class="flow | extra-services__list">
+              <li>
+                <article class="flow">
+                  <header class="flex | extra-services__header">
+                    <div class="service-icon" aria-hidden="true">
+                      <ChatIcon />
+                    </div>
+                    <h3>Integración de Chats y ChatBots:</h3>
+                  </header>
+                  <ul>
+                    <li>Chat WhatsApp mediante botón flotante.</li>
+                    <li>Chat en vivo para hablar con tus clientes.</li>
+                    <li>
+                      Integración de un ChatBot con respuestas automáticas.
+                    </li>
+                  </ul>
+                </article>
+              </li>
+              <li>
+                <article class="flow">
+                  <header class="flex | extra-services__header">
+                    <div class="service-icon" aria-hidden="true">
+                      <MaintenanceIcon />
+                    </div>
+                    <h3>Mantenimiento del sitio web:</h3>
+                  </header>
+                  <ul>
+                    <li>Cambios de contenidos y secciones.</li>
+                    <li>Limpieza de SPAM.</li>
+                    <li>
+                      Solución a problemas con el funcionamiento web (errores de
+                      PHP o de visualización, etc).
+                    </li>
+                    <li>
+                      Levantamiento de las caídas de tu hosting o servidor.
+                    </li>
+                    <li>
+                      Mantenimiento mensual para tu web o cambios puntuales.
+                    </li>
+                  </ul>
+                </article>
+              </li>
+              <li>
+                <article class="flow">
+                  <header class="flex | extra-services__header">
+                    <div class="service-icon" aria-hidden="true">
+                      <MailIcon />
+                    </div>
+                    <h3>Creación de Boletines/Newsletters:</h3>
+                  </header>
+                  <ul>
+                    <li>Diseño de newsletters.</li>
+                    <li>Maquetación de newsletters en HTML5.</li>
+                    <li>
+                      Creación, gestión y envío de newsletters en MailChimp.
+                    </li>
+                    <li>Integración de tu web con MailChimp.</li>
+                    <li>Integración de tu web WordPress con MailPoet.</li>
+                    <li>Newsletters automáticos.</li>
+                    <li>
+                      Reporte de resultados del newsletter enviado (bajas,
+                      rebotes, aperturas, etc).
+                    </li>
+                  </ul>
+                </article>
+              </li>
+            </ul>
+          </div>
+          <div class="right-col">
+            <ul class="flow |extra-services__list">
+              <li>
+                <article class="flow">
+                  <header class="flex | extra-services__header">
+                    <div class="service-icon" aria-hidden="true">
+                      <SecurityIcon />
+                    </div>
+                    <h3>Mejoras de Seguridad Web:</h3>
+                  </header>
+                  <ul>
+                    <li>Seguridad con certificados SSL/HTTPS.</li>
+                    <li>
+                      Actualización de WorPress, WooCommerce, Plugins y Themes a
+                      últimas versiones.
+                    </li>
+                    <li>
+                      Actualización de seguridad con nuevas versiones de PHP.
+                    </li>
+                    <li>
+                      Copias de seguridad (backups) completas de archivos y
+                      bases de datos.
+                    </li>
+                    <li>
+                      Instalación de reCAPTCHA para evitar correos no deseados y
+                      SPAM.
+                    </li>
+                  </ul>
+                </article>
+              </li>
+              <li>
+                <article class="flow">
+                  <header class="flex | extra-services__header">
+                    <div class="service-icon" aria-hidden="true">
+                      <SocialIcon />
+                    </div>
+                    <h3>Artículos en redes sociales:</h3>
+                  </header>
+                  <ul>
+                    <li>Alta de artículos y noticias en tu blog.</li>
+                    <li>Publicación de tus artículos en redes sociales.</li>
+                    <li>
+                      Integración de tu web con las redes sociales, botones de
+                      me gusta y compartir.
+                    </li>
+                  </ul>
+                </article>
+              </li>
+              <li>
+                <article class="flow">
+                  <header class="flex | extra-services__header">
+                    <div class="service-icon" aria-hidden="true">
+                      <SocialIcon />
+                    </div>
+                    <h3>Servicios adicionales:</h3>
+                  </header>
+                  <ul>
+                    <li>Alta de artículos y noticias en tu blog.</li>
+                    <li>Publicación de tus artículos en redes sociales.</li>
+                    <li>
+                      Integración de tu web con las redes sociales, botones de
+                      me gusta y compartir.
+                    </li>
+                  </ul>
+                </article>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

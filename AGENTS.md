@@ -7,10 +7,10 @@ Página web personal/portafolio de desarrollador web freelance enfocado en traba
 - Cumplimiento con nivel AA de accesibilidad basada en WCAG 2.2.
 
 ## Comandos
-- `npm run dev` — Iniciar el servidor de desarrollo local en `localhost:4321`
-- `npm run build` — Construir el sitio de producción en `./dist/`
-- `npm run preview` — Previsualizar la compilación localmente antes de desplegar
-- `npm run astro ...` — Ejecutar comandos de la CLI como `astro add`, `astro check`
+- `pnpm run dev` — Iniciar el servidor de desarrollo local en `localhost:4321`
+- `pnpm run build` — Construir el sitio de producción en `./dist/`
+- `pnpm run preview` — Previsualizar la compilación localmente antes de desplegar
+- `pnpm run astro ...` — Ejecutar comandos de la CLI como `astro add`, `astro check`
 
 ## Estructura del proyecto
 - **src/** — Directorio principal de código fuente (componentes, páginas)
