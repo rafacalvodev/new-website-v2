@@ -1,11 +1,16 @@
-<header>
-  <div class="wrapper">
+---
+import Button from "../components/ui/Button.astro";
+---
+
+<div class="wrapper">
+  <header>
     <div class="cluster">
       <a href="/" class="logo">
+        <img src="/logo.svg" alt="" />
         Rafael Calvo
       </a>
       <nav class="main-menu">
-        <ul>
+        <ul class="cluster">
           <li>
             <a href="/">Inicio</a>
           </li>
@@ -21,11 +26,90 @@
           <li>
             <a href="/blog">Blog</a>
           </li>
+          <li>
+            <a href="/contacto">Contacto</a>
+          </li>
         </ul>
       </nav>
-      <a href="/contacto" class="nav-cta button">
-        Contacto
-      </a>
+      <Button href="/contacto" variant="primary" class="nav-cta">
+        Agendar llamada
+      </Button>
     </div>
-  </div>
-</header>
+  </header>
+</div>
+
+<style lang="css">
+  header {
+    --gutter: var(--space-s);
+    background-color: var(--white);
+    padding: 0.5em 0.5em;
+    margin: 1rem 0;
+    border: 1px solid var(--color-gray-200);
+    border-radius: 50px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+    --cluster-wrap: var(--brand-header-nav-ul-wrap, wrap);
+    --cluster-column-gap: var(
+      --header-nav-ul-cluster-column-gap,
+      var(--space-l)
+    );
+    --cluster-row-gap: var(--header-nav-ul-cluster-row-gap, var(--space-xs));
+    --cluster-horizontal-alignment: space-between;
+    --cluster-vertical-alignment: var(
+      --header-nav-ul-cluster-vertical-alignment,
+      center
+    );
+    --cluster-direction: var(--header-nav-ul-cluster-direction, row);
+  }
+
+  .cluster {
+    --header-nav-ul-cluster-horizontal-alignment: space-between;
+    gap: auto;
+  }
+
+  .logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    font-family: var(--title-font-family);
+    text-decoration: none;
+    color: var(--color-text);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .logo img {
+    width: 3rem;
+    height: 3rem;
+    margin-right: 0.5rem;
+  }
+
+  .main-menu ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+  }
+
+  .main-menu a:not(.button) {
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--color-text);
+    transition: color 0.3s ease;
+  }
+
+  .main-menu a:not(.button):hover {
+    color: var(--color-primary-500);
+    text-decoration: underline;
+  }
+
+  /* .nav-cta.button {
+    background-color: var(--color-primary-500);
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+  } */
+</style>

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Button from "../components/ui/Button.astro";
 ---
 
 <BaseLayout>
@@ -7,20 +8,32 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   <section class="hero">
     <div class="wrapper">
       <div class="hero-grid">
-        <div class="hero-text">
-          <h1>Tu negocio en línea, sin complicaciones</h1>
+        <div class="hero-content flow">
+          <h1 class="hero-title">Tu negocio en línea, sin complicaciones</h1>
           <p>
             Olvídate de la tecnología y acelera tu crecimiento. Soy Rafael
             Calvo, desarrollo sitios web profesionales para negocios y
             emprendedores que quieren vender más y ganar presencia digital.
           </p>
+          <p>
+            Agenda una llamada gratuita para conocer cómo puedo ayudarte a
+            crecer tu negocio en línea.
+          </p>
           <div class="hero-cta">
-            <a href="#contacto" class="button">
-              Muy bien, hablemos
-            </a>
-            <a href="/servicios" class="button">
+            <Button
+              href="/contacto"
+              variant="primary"
+              class="hero-cta__primary"
+            >
+              Agendar llamada
+            </Button>
+            <Button
+              href="/servicios"
+              variant="secondary"
+              class="hero-cta__secondary"
+            >
               Ver qué hago
-            </a>
+            </Button>
           </div>
         </div>
         <div class="hero-image">
@@ -33,141 +46,133 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     </div>
   </section>
   <!-- SERVICES SECTION -->
-  <section class="services">
+  <section class="services home-section">
     <div class="wrapper">
-      <div class="services_header">
+      <div class="services__header">
         <h2>Servicios que hacen crecer a tu negocio</h2>
         <p>
           Cinco formas de llevar tu negocio a internet y hacerlo crecer de
           verdad.
         </p>
       </div>
-      <ul class="services__list">
-        <li class="services__item">
-          <details>
-            <summary>
+      <ul class="services__grid">
+        <li class="services__grid-item service-1">
+          <article class="card">
+            <header class="card__header">
+              <p>Para captar clientes</p>
               <h3>Diseño y Desarrollo web</h3>
-              <span>&#8594;</span>
-            </summary>
-            <div class="services__panel">
-              <p>
-                Creación de sitios web profesionales, desde landing pages hasta
-                sitios corporativos robustos, adaptados a dispositivos móviles y
-                optimizados para la conversión.
-              </p>
-              <div class="card_buttons">
-                <a href="#" class="button whatsapp-button">
-                  Consultar por WhatsApp
-                </a>
-                <a href="#" class="button">
-                  Más sobre diseño web
-                </a>
-              </div>
+            </header>
+            <p>
+              Creación de sitios web profesionales, desde landing pages hasta
+              sitios corporativos robustos, adaptados a dispositivos móviles y
+              optimizados para la conversión.
+            </p>
+            <div class="card_buttons">
+              <a href="#" class="button whatsapp-button">
+                Consultar por WhatsApp
+              </a>
+              <a href="#" class="button">
+                Más sobre diseño web
+              </a>
             </div>
-          </details>
+          </article>
         </li>
-        <li class="services__item">
-          <details>
-            <summary>
+        <li class="services__grid-item service-2">
+          <article class="card">
+            <header class="card__header">
+              <p>Para vender</p>
               <h3>Tiendas Online</h3>
-              <span>&#8594;</span>
-            </summary>
-            <div class="services__panel">
-              <p>
-                Desarrollo de tiendas virtuales seguras y fáciles de gestionar
-                con integración de sistemas de pago, gestión de inventario y
-                automatización de ventas.
-              </p>
-              <div class="card_buttons">
-                <a href="#" class="button whatsapp-button">
-                  Consultar por WhatsApp
-                </a>
-                <a href="#" class="button">
-                  Más sobre tiendas online
-                </a>
-              </div>
+            </header>
+            <p>
+              Creación de sitios web profesionales, desde landing pages hasta
+              sitios corporativos robustos, adaptados a dispositivos móviles y
+              optimizados para la conversión.
+            </p>
+            <div class="card_buttons">
+              <a href="#" class="button whatsapp-button">
+                Consultar por WhatsApp
+              </a>
+              <a href="#" class="button">
+                Más sobre tiendas online
+              </a>
             </div>
-          </details>
+          </article>
         </li>
-        <li class="services__item">
-          <details>
-            <summary>
+        <li class="services__grid-item service-3">
+          <article class="card">
+            <header class="card__header">
+              <p>Aparece en buscadores y en chats de IA</p>
               <h3>Optimización SEO y GEO</h3>
-              <span>&#8594;</span>
-            </summary>
-            <div class="services__panel">
-              <p>
-                Mejora de la visibilidad en Google mediante optimización técnica
-                (WPO), investigación de palabras clave y mejora de la velocidad
-                de carga para atraer tráfico orgánico.
-              </p>
-              <div class="card_buttons">
-                <a href="#" class="button whatsapp-button">
-                  Consultar por WhatsApp
-                </a>
-                <a href="#" class="button">
-                  Más sobre SEO
-                </a>
-              </div>
+            </header>
+            <p>
+              Mejora de la visibilidad en Google mediante optimización técnica
+              (WPO), investigación de palabras clave y mejora de la velocidad de
+              carga para atraer tráfico orgánico.
+            </p>
+            <div class="card_buttons">
+              <a href="#" class="button whatsapp-button">
+                Consultar por WhatsApp
+              </a>
+              <a href="#" class="button">
+                Más sobre optimización SEO y GEO
+              </a>
             </div>
-          </details>
+          </article>
         </li>
-        <li class="services__item">
-          <details>
-            <summary>
+        <li class="services__grid-item service-4">
+          <article class="card">
+            <header class="card__header">
+              <p>Para mantener tu sitio web actualizado</p>
               <h3>Mantenimiento Web</h3>
-              <span>&#8594;</span>
-            </summary>
-            <div class="services__panel">
-              <p>
-                Servicio de soporte técnico que incluye actualizaciones de
-                WordPress, monitoreo de seguridad contra hackeos, copias de
-                seguridad y resolución de errores.
-              </p>
-              <div class="card_buttons">
-                <a href="#" class="button whatsapp-button">
-                  Consultar por WhatsApp
-                </a>
-                <a href="#" class="button">
-                  Más sobre mantenimiento
-                </a>
-              </div>
+            </header>
+            <p>
+              Servicio de soporte técnico que incluye actualizaciones de
+              WordPress, monitoreo de seguridad contra hackeos, copias de
+              seguridad y resolución de errores.
+            </p>
+            <div class="card_buttons">
+              <a href="#" class="button whatsapp-button">
+                Consultar por WhatsApp
+              </a>
+              <a href="#" class="button">
+                Más sobre mantenimiento web
+              </a>
             </div>
-          </details>
+          </article>
         </li>
-        <li class="services__item">
-          <details>
-            <summary>
+        <li class="services__grid-item service-5">
+          <article class="card">
+            <header class="card__header">
+              <p>Sal del molde de lo genérico</p>
               <h3>Arreglo de webs hechas con IA</h3>
-              <span>&#8594;</span>
-            </summary>
-            <div class="services__panel">
-              <p>
-                Revisión y arreglo de sitios web generados con inteligencia
-                artificial, para asegurar que funcionen correctamente y cumplan
-                con los estándares de calidad.
-              </p>
-              <div class="card_buttons">
-                <a href="#" class="button whatsapp-button">
-                  Consultar por WhatsApp
-                </a>
-                <a href="#" class="button">
-                  Más sobre arreglo de webs
-                </a>
-              </div>
+            </header>
+            <p>
+              Revisión y arreglo de sitios web generados con inteligencia
+              artificial, para asegurar que funcionen correctamente y cumplan
+              con los estándares de calidad.
+            </p>
+            <div class="card_buttons">
+              <a href="#" class="button whatsapp-button">
+                Consultar por WhatsApp
+              </a>
+              <a href="#" class="button">
+                Más sobre arreglo de webs hechas con IA
+              </a>
             </div>
-          </details>
+          </article>
+        </li>
+        <li class="services__grid-item grid-cta">
+          <a href="#" class="button">
+            Hablemos de tu proyecto
+          </a>
         </li>
       </ul>
-      <a href="#" class="button">
-        Hablemos de tu proyecto
-      </a>
     </div>
   </section>
   <!-- ABOUT SECTION -->
-  <section class="about">
+  <section class="about home-section">
     <div class="wrapper">
-      <div class="about__grid">
+      <div class="about__grid grid">
         <div class="about__image">
           <img
             src="https://images.pexels.com/photos/7988113/pexels-photo-7988113.jpeg?auto=compress&cs=tinysrgb&w=640&h=427&dpr=2"
@@ -187,27 +192,27 @@ import BaseLayout from "../layouts/BaseLayout.astro";
             un diseño utilitario y funcional que no pierde de vista la estética
             moderna ni la facilidad de uso.
           </p>
-          <ul class="about__grid">
+          <ul class="about__stats grid">
             <li>
-              <article>
+              <article class="card">
                 <h3>5+</h3>
                 <p>Años de experiencia</p>
               </article>
             </li>
             <li>
-              <article>
+              <article class="card">
                 <h3>50+</h3>
                 <p>Proyectos completados</p>
               </article>
             </li>
             <li>
-              <article>
+              <article class="card">
                 <h3>100%</h3>
                 <p>Satisfacción del cliente</p>
               </article>
             </li>
             <li>
-              <article>
+              <article class="card">
                 <h3>24/7</h3>
                 <p>Soporte técnico</p>
               </article>
@@ -221,13 +226,13 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     </div>
   </section>
   <!-- PORTFOLIO SECTION  -->
-  <section class="portfolio">
+  <section class="portfolio home-section">
     <div class="wrapper">
       <div class="portfolio__header">
         <h2>Portafolio de proyectos</h2>
         <p>Algunos de los proyectos que he desarrollado para mis clientes.</p>
       </div>
-      <ul class="portfolio__list">
+      <ul class="portfolio__list grid">
         <li>
           <article class="portfolio__item card">
             <img
@@ -301,7 +306,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     </div>
   </section>
   <!-- TESTIMONIALS SECTION -->
-  <section class="testimonials">
+  <section class="testimonials home-section">
     <div class="wrapper">
       <div class="testimonials__header">
         <h2>Lo que dicen mis clientes</h2>
@@ -310,9 +315,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
           recomiendan mis servicios.
         </p>
       </div>
-      <ul class="testimonials__list">
+      <ul class="testimonials__list grid">
         <li>
-          <article class="testimonial card">
+          <article class="testimonial card flow">
             <p>
               "Rafael es un profesional excepcional. Su trabajo en nuestro sitio
               web ha superado nuestras expectativas y ha ayudado a aumentar
@@ -323,7 +328,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
           </article>
         </li>
         <li>
-          <article class="testimonial card">
+          <article class="testimonial card flow">
             <p>
               "Trabajar con Rafael fue una experiencia increíble. Su atención al
               detalle y su conocimiento técnico nos ayudaron a lanzar nuestro
@@ -334,7 +339,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
           </article>
         </li>
         <li>
-          <article class="testimonial card">
+          <article class="testimonial card flow">
             <p>
               "Recomiendo a Rafael sin dudarlo. Su enfoque profesional y su
               capacidad para entender nuestras necesidades nos permitió crear un
@@ -348,3 +353,96 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     </div>
   </section>
 </BaseLayout>
+
+<style lang="css">
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .hero {
+    padding: var(--space-2xl) 0;
+    background-color: var(--color-gray-100);
+  }
+
+  .hero-title .cluster {
+    --cutter: 1em;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--space-l);
+    align-items: center;
+  }
+
+  .hero-image img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--border-radius);
+  }
+
+  .hero-cta {
+    display: flex;
+    gap: var(--space-2xs);
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .services__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    margin-top: var(--flow-space, var(--space-s));
+  }
+
+  @media (min-width: 600px) {
+    .services__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 900px) {
+    .services__grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-rows: repeat(3, 1fr);
+      grid-template-areas:
+        "service-1 service-1 service-2"
+        "service-1 service-1 service-3"
+        "service-4 service-5 grid-cta";
+    }
+
+    .service-1 {
+      grid-area: service-1;
+    }
+
+    .service-1 .card {
+      height: 100%;
+    }
+
+    .service-2 {
+      grid-area: service-2;
+    }
+
+    .service-3 {
+      grid-area: service-3;
+    }
+
+    .service-4 {
+      grid-area: service-4;
+    }
+
+    .service-5 {
+      grid-area: service-5;
+    }
+
+    .grid-cta {
+      grid-area: grid-cta;
+    }
+  }
+
+  .home-section {
+    padding: var(--space-l) 0;
+  }
+</style>

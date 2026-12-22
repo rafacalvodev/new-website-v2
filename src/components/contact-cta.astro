@@ -1,6 +1,6 @@
 <section class="contact-cta">
   <div class="wrapper">
-    <div class="contact-cta__grid">
+    <div class="contact-cta__grid grid">
       <div class="contact-cta__content">
         <h2>¿Tienes un proyecto en mente?</h2>
         <p>Contáctame para discutir cómo podemos trabajar juntos.</p>
@@ -14,7 +14,11 @@
         </a>
       </div>
       <div class="contact-cta__form">
-        <form action="https://formspree.io/f/mnqvkwqk" method="POST">
+        <form
+          class="flex"
+          action="https://formspree.io/f/mnqvkwqk"
+          method="POST"
+        >
           <input type="text" name="name" placeholder="Nombre" required />
           <input
             type="email"
@@ -29,3 +33,15 @@
     </div>
   </div>
 </section>
+
+<style lang="css">
+  .contact-cta {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: var(--space-l) 0;
+  }
+
+  .contact-cta .flex {
+    --flex-direction: column;
+  }
+</style>

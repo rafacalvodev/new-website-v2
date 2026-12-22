@@ -1,16 +1,44 @@
 :root {
   /* COLORS */
-  --primary-color: #f44a22;
-  --secondary-color: #2c53b5;
+  --color-primary-50: #fff9f4;
+  --color-primary-100: #fff1e6;
+  --color-primary-200: #ffe3d2;
+  --color-primary-300: #ffceb8;
+  --color-primary-400: #ffb298;
+  --color-primary-500: #ff8a6f;
+  --color-primary-600: #ea5942;
+  --color-primary-700: #c8331d;
+  /* Main color ↓ */
+  --color-primary-800: #aa0900;
+  --color-primary-900: #840000;
+  --color-primary-950: #5f0000;
+  --color-gray-50: #fafafa;
+  --color-gray-100: #f4f4f5;
+  --color-gray-200: #e5e5e6;
+  --color-gray-300: #d6d5d7;
+  --color-gray-400: #a5a3a8;
+  /* Main gray color ↓ */
+  --color-gray-500: #67656a;
+  --color-gray-600: #565459;
+  --color-gray-700: #424045;
+  --color-gray-800: #282829;
+  --color-gray-900: #19191a;
+  --color-gray-950: #0a090b;
+  --color-secondary-50: #f0f7fe;
+  --color-secondary-100: #ddecfc;
+  --color-secondary-200: #c3defa;
+  --color-secondary-300: #9acaf6;
+  --color-secondary-400: #6badef;
+  --color-secondary-500: #488de9;
+  --color-secondary-600: #3371dd;
+  --color-secondary-700: #2a5ccb;
+  /* Main secondary color ↓ */
+  --color-secondary-800: #2c53b5;
+  --color-secondary-900: #264282;
+  --color-secondary-950: #1b2a50;
   --text-color: #0e0e0e;
   --white: #ffffff;
   --black: #000000;
-  --very-light-gray: #f6f8f9;
-  --lighter-gray: #e5e5e6;
-  --light-gray: #f6f8f9;
-  --medium-gray: #a5a3a8;
-  --gray: #67656a;
-  --dark-gray: #333333;
 
   /* TYPOGRAPHY */
 
@@ -32,8 +60,14 @@
   /* Step 5: 49.7664px → 73.2422px */
   --fs-step-5: clamp(3.1104rem, 2.5102rem + 2.6677vw, 4.5776rem);
 
-  --font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-family: 'Atkinson Hyperlegible Next Regular', sans-serif;
+  --title-font-family: 'Rubik Regular', sans-serif;
 
+  --measure: 65ch;
+  --measure-xs: 20ch;
+  --measure-s: 35ch;
+  --measure-m: 45ch;
+  --measure-l: 75ch;
 
   /* SPACING */
 
@@ -78,4 +112,18 @@
   /* Custom pairs */
   /* Space s-l: 20px → 48px */
   --space-s-l: clamp(1.25rem, 0.5341rem + 3.1818vw, 3rem);
+
+  /* ---------------------------- */
+  --wrapper-max-width: 1680px;
+  --gutter-wrapper-inline: var(--gutter);
+  --gutter: var(--space-s-m);
+
+  --card-border-radius: 0.8em;
+
+  @media (min-width: 600px) {
+    :root {
+      --gutter: var(--space-xl);
+      --small-screen: 0;
+    }
+  }
 }

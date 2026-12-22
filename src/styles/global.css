@@ -1,1 +1,214 @@
 /* RESET */
+/* A modern minimal reset */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3,
+h4,
+button,
+input,
+label {
+  line-height: 1.1;
+}
+
+/* GENERAL STYLES */
+@font-face {
+  font-family: 'Rubik Regular';
+  src: url('../fonts/Rubik-VariableFont_wght.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Rubik Italic';
+  src: url('../fonts/Rubik-Italic-VariableFont_wght.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next Regular';
+  src: url('../fonts/AtkinsonHyperlegibleNext-VariableFont_wght.ttf') format('woff2');
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next Italic';
+  src: url('../fonts/AtkinsonHyperlegibleNext-Italic-VariableFont_wght.ttf') format('woff2');
+}
+
+body {
+  background-color: var(--color-gray-100);
+  color: var(--text-color);
+  font-family: var(--font-family);
+  font-size: var(--fs-step-0);
+  font-weight: 400;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--title-font-family);
+  color: var(--text-color);
+}
+
+h1,
+h2 {
+  font-weight: 700;
+}
+
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+}
+
+p {
+  max-width: 80ch;
+}
+
+ul {
+  /* … */
+}
+
+blockquote {
+  /* … */
+}
+
+/* UTILITIES */
+
+.wrapper {
+  margin-inline: auto;
+  max-width: var(--wrapper-max-width);
+  padding-inline: var(--gutter-wrapper-inline, var(--gutter));
+  position: relative;
+}
+
+.flow>*+* {
+  margin-top: var(--flow-space, var(--space-s));
+}
+
+.cluster {
+  align-items: var(--cluster-vertical-alignment, center);
+  column-gap: var(--cluster-column-gap, var(--gutter, var(--space-s-m)));
+  display: flex;
+  flex-direction: var(--cluster-direction, row);
+  flex-wrap: var(--cluster-wrap, wrap);
+  justify-content: var(--cluster-horizontal-alignment, flex-start);
+  row-gap: var(--cluster-row-gap, var(--gutter, var(--space-s-m)));
+}
+
+.flex {
+  display: flex;
+  flex-direction: var(--flex-direction, row);
+  flex-wrap: var(--flex-wrap, wrap);
+  justify-content: var(--flex-justify-content, flex-start);
+  align-items: var(--flex-align-items, stretch);
+  gap: var(--flex-gap, var(--gutter, var(--space-s-m)));
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-s);
+  margin-top: var(--flow-space, var(--space-s));
+}
+
+/* BLOCKS */
+
+.card {
+  border: 1px solid var(--color-gray-300);
+  border-radius: var(--card-border-radius);
+  padding: var(--space-s);
+}
+
+/* Light styling for presentation */
+details {
+  border-block-end: 1px solid #000;
+  margin-block: .5rem;
+  padding-block: .5rem;
+}
+
+summary {
+  /* Pin the custom marker to the container */
+  position: relative;
+  /* Register summary as an anchor element */
+  anchor-name: --summary;
+
+  &::marker {
+    content: "";
+  }
+
+  &::before,
+  &::after {
+    /* Custom marker dimensions */
+    content: "";
+    border-block-start: 3px solid orangered;
+    height: 0;
+    width: 1rem;
+
+    /* Positions the lines */
+    inset-block-start: 50%;
+    inset-inline-end: 0;
+
+    /* Anchor the shape to the summary */
+    position: absolute;
+    position-anchor: --summary;
+    position-area: top end;
+  }
+
+  /* Rotate just the ::after line to create a "+"" shape */
+  &::after {
+    transform: rotate(90deg);
+    transform-origin: 50%;
+  }
+}
+
+/* SITEWIDE */
+
+footer {
+  margin-top: auto;
+}
